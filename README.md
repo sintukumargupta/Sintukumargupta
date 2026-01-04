@@ -1,9 +1,15 @@
-# 👋 Hi, I'm **Sintu Kumar Gupta**
+<!-- Animated Header -->
 
-> 🛡️ **Cybersecurity Professional** | 🌐 **Web Developer** | ☁️ **AWS & Machine Learning Enthusiast**
+<h1 align="center">Hi 👋, I'm <span style="color:#0abde3">Sintu Kumar Gupta</span></h1>
+<h3 align="center">🛡️ Cybersecurity Professional | 🌐 Web Developer | ☁️ AWS & ML Enthusiast</h3>
 
-📍 India | 📧 [sintuallipur@gmail.com](mailto:sintuallipur@gmail.com)
-🔗 [LinkedIn](https://linkedin.com/in/sintukumargupta) | [GitHub](https://github.com/)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Cybersecurity+%26+Ethical+Hacking;Secure+Web+Development;AWS+Cloud+Security;Always+Learning+%26+Building" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sintukumargupta&label=Profile%20Views&color=0abde3&style=flat" />
+</p>
 
 ---
 
@@ -16,6 +22,10 @@ I am a **Cybersecurity and Web Development professional** with strong hands-on e
 ---
 
 ## 🛠️ Technical Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,aws,linux,git,github" />
+</p>
 
 ### 🔐 Cybersecurity
 
@@ -89,6 +99,10 @@ I am a **Cybersecurity and Web Development professional** with strong hands-on e
 
 ## 🚀 Technical Projects
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sintukumargupta&bg_color=0d1117&color=0abde3&line=0abde3&point=ffffff&area=true&hide_border=true" />
+</p>
+
 ### 🔎 Security Vulnerability Assessment Tool
 
 **Tech:** Python, Kali Linux, Nmap, Metasploit
@@ -107,6 +121,63 @@ I am a **Cybersecurity and Web Development professional** with strong hands-on e
 ✔ Implemented CSP, HTTPS, input validation
 ✔ XSS & security header protection
 ✔ Tested using OWASP ZAP & Burp Suite
+✔ Achieved **95% security score** in assessments
+
+---
+
+### ☁️ AWS Cloud Security Implementation
+
+**Tech:** AWS EC2, IAM, S3, CloudWatch
+
+✔ Secure cloud infrastructure deployment
+✔ IAM least-privilege access for 20+ users
+✔ Real-time monitoring with CloudWatch
+✔ Encryption, secure S3 policies & VPC setup
+
+---
+
+## 💼 Experience
+
+### 🧑‍💻 Cybersecurity Training & Research *(Self-Directed)*
+
+🗓️ *July 2024 – Present*
+
+* ⏱️ 500+ hours of hands-on cybersecurity training
+* 🔬 Security assessments on 15+ environments
+* 🧪 Penetration testing in controlled labs
+* 🌐 Network traffic analysis using Wireshark
+* 📝 Created vulnerability & incident response reports
+
+---
+
+## 🏆 Achievements & Activities
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sintukumargupta&theme=onedark&no-frame=true&row=1&column=6" />
+</p>
+
+* 🎓 Cisco Networking Academy Graduate
+* ☁️ AWS Machine Learning Certified
+* 🔍 Security Research on emerging threats
+* 🧪 Completed 100+ hands-on security labs
+* 💡 Strong analytical & problem-solving skills
+
+---
+
+## 📌 What I'm Looking For
+
+* Cybersecurity Analyst / SOC Analyst roles
+* Junior Penetration Tester
+* Security-focused Web Developer roles
+* Cloud Security & DevSecOps opportunities
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0abde3&height=120&section=footer" />
+</p>
+
+⭐ *If you like my work, feel free to star my repositories and connect with me!*✔ Tested using OWASP ZAP & Burp Suite
 ✔ Achieved **95% security score** in assessments
 
 ---
